@@ -1,0 +1,201 @@
+export default function TAMSIndustryWebsite() {
+  const industries = [
+    {
+      title: "Pharma & Life Sciences",
+      description:
+        "Reliability, maintenance, and asset management support for regulated environments where uptime, compliance, and execution quality matter.",
+      bullets: ["CMMS / EAM support", "Criticality & reliability strategy", "Spare parts optimization"],
+    },
+    {
+      title: "Manufacturing",
+      description:
+        "Practical maintenance and reliability solutions that improve equipment performance, reduce downtime, and support scalable operations.",
+      bullets: ["Maintenance program development", "Asset hierarchy & master data", "Preventive maintenance optimization"],
+    },
+    {
+      title: "Food & Beverage",
+      description:
+        "Structured asset care and maintenance processes to support production continuity, quality requirements, and operational efficiency.",
+      bullets: ["Equipment strategy development", "Work management improvement", "Asset documentation standardization"],
+    },
+    {
+      title: "Data Centers",
+      description:
+        "Reliability-centered support for critical infrastructure where risk reduction, uptime, and disciplined maintenance execution are essential.",
+      bullets: ["Critical asset analysis", "Maintenance planning support", "Reliability program framework"],
+    },
+  ];
+
+  const services = [
+    "Asset Management Program Development",
+    "Maintenance & Reliability Assessments",
+    "Criticality Analysis",
+    "Reliability Strategy Design",
+    "Spare Parts Strategy",
+    "CMMS / EAM Data & Process Support",
+  ];
+
+  const differentiators = [
+    "Industry-focused support for regulated and mission-critical operations",
+    "Hands-on, execution-minded approach rather than generic consulting",
+    "Built around uptime, maintainability, and long-term program sustainability",
+    "Able to support both strategic planning and detailed field execution",
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-white">
+      <section className="relative overflow-hidden border-b border-white/10">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.18),transparent_30%),radial-gradient(circle_at_left,rgba(16,185,129,0.12),transparent_30%)]" />
+        <div className="relative mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
+          <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+            <div>
+              <div className="mb-5 inline-flex items-center rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-1 text-sm text-cyan-200">
+                Trident Asset Management Solutions
+              </div>
+              <h1 className="max-w-4xl text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+                Reliability and asset management support for complex, critical operations.
+              </h1>
+              <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+                We help organizations in pharma, manufacturing, food & beverage, and data centers improve maintenance effectiveness, strengthen reliability programs, and build sustainable asset management practices.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <a
+                  href="#contact"
+                  className="rounded-2xl bg-white px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg transition hover:-translate-y-0.5"
+                >
+                  Request a Consultation
+                </a>
+                <a
+                  href="#services"
+                  className="rounded-2xl border border-white/15 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/5"
+                >
+                  Explore Services
+                </a>
+              </div>
+            </div>
+
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+              <div className="rounded-[28px] border border-white/10 bg-white/5 p-6 backdrop-blur">
+                <div className="text-sm uppercase tracking-[0.2em] text-slate-400">Core Focus</div>
+                <div className="mt-3 text-2xl font-semibold">Maintenance, Reliability, and Asset Management</div>
+                <p className="mt-3 text-slate-300">
+                  From strategy design to asset data structure, we support programs that are practical, scalable, and built to last.
+                </p>
+              </div>
+              <div className="rounded-[28px] border border-white/10 bg-white/5 p-6 backdrop-blur">
+                <div className="text-sm uppercase tracking-[0.2em] text-slate-400">Industry Coverage</div>
+                <div className="mt-3 text-2xl font-semibold">Pharma, Manufacturing, Food & Beverage, Data Centers</div>
+                <p className="mt-3 text-slate-300">
+                  Specialized support for environments where equipment performance and operational continuity are non-negotiable.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+        <div className="max-w-3xl">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-cyan-300">Services</p>
+          <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Built for uptime, clarity, and execution.</h2>
+          <p className="mt-4 text-lg leading-8 text-slate-300">
+            We partner with organizations that need more than theory. Our work is designed to improve asset performance, support operational readiness, and bring structure to maintenance and reliability programs.
+          </p>
+        </div>
+
+        <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+          {services.map((service) => (
+            <div key={service} className="rounded-[26px] border border-white/10 bg-slate-900 p-6 shadow-2xl shadow-black/20 transition hover:-translate-y-1">
+              <div className="text-lg font-medium text-white">{service}</div>
+              <p className="mt-3 text-sm leading-7 text-slate-400">
+                Focused support tailored to your site, systems, and operational priorities.
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="industries" className="border-y border-white/10 bg-white/[0.03]">
+        <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+          <div className="max-w-3xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-300">Industries</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Support aligned to the demands of each environment.</h2>
+          </div>
+
+          <div className="mt-10 grid gap-6 lg:grid-cols-2">
+            {industries.map((industry) => (
+              <div key={industry.title} className="rounded-[30px] border border-white/10 bg-slate-950/70 p-7">
+                <h3 className="text-2xl font-semibold">{industry.title}</h3>
+                <p className="mt-3 leading-8 text-slate-300">{industry.description}</p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {industry.bullets.map((bullet) => (
+                    <span key={bullet} className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-slate-200">
+                      {bullet}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+        <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-cyan-300">Why TAMS</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">A practical partner for reliability-focused organizations.</h2>
+            <p className="mt-4 text-lg leading-8 text-slate-300">
+              Our approach is structured, collaborative, and grounded in what actually works in the field. We help bridge the gap between maintenance execution, asset data, and long-term reliability performance.
+            </p>
+          </div>
+
+          <div className="grid gap-4">
+            {differentiators.map((item) => (
+              <div key={item} className="rounded-[24px] border border-white/10 bg-slate-900 p-5">
+                <p className="text-base leading-7 text-slate-200">{item}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" className="mx-auto max-w-7xl px-6 pb-20 lg:px-8">
+        <div className="rounded-[32px] border border-white/10 bg-gradient-to-br from-cyan-500/10 via-slate-900 to-emerald-500/10 p-8 sm:p-10 lg:p-12">
+          <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-cyan-300">Contact</p>
+              <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Let’s talk about your site, assets, and priorities.</h2>
+              <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-300">
+                Whether you need program support, maintenance strategy development, or help strengthening asset management foundations, we can start with a focused conversation.
+              </p>
+            </div>
+
+            <div className="rounded-[28px] border border-white/10 bg-slate-950/80 p-6">
+              <div className="space-y-4 text-sm text-slate-300">
+                <div>
+                  <div className="font-semibold text-white">Email</div>
+                  <div>ContactUs@TridentAssetManagementSolutions.com</div>
+                </div>
+                <div>
+                  <div className="font-semibold text-white">Phone</div>
+                  <div>(434) 260-3599</div>
+                </div>
+                <div>
+                  <div className="font-semibold text-white">Service Areas</div>
+                  <div>Shenandoah Valley • On-site • Hybrid • Remote support</div>
+                </div>
+              </div>
+              <a
+                href="mailto:ContactUs@TridentAssetManagementSolutions.com"
+                className="mt-6 inline-flex rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-slate-950"
+              >
+                Email Us
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
